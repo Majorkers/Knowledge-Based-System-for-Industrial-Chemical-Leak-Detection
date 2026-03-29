@@ -1,0 +1,7 @@
+2025.12.01 19:20:31.643 EET zormp - beginTransaction(Delete simple instance ???????gnosiaka_Class10012) returns false
+2025.12.01 19:20:31.645 EET zormp - deleteSimpleInstance(???????gnosiaka_Class10012) returns null
+2025.12.01 19:20:31.646 EET zormp - commitTransaction() returns true
+2025.12.01 19:20:48.009 EET zormp - beginTransaction(Delete class ?????? -- Apply to: ??????) returns false
+2025.12.01 19:20:48.010 EET zormp - setDirectOwnSlotValues(??????, :ROLE, []) returns null
+2025.12.01 19:20:48.010 EET zormp - deleteCls(??????) returns null
+2025.12.01 19:20:48.012 EET zormp - commitTransaction() returns true
